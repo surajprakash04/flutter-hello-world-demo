@@ -23,7 +23,7 @@ To run this project locally, ensure you have the Flutter SDK installed and confi
 Clone the repository:
 
 Bash
-git clone https://github.com/YOUR_USERNAME/flutter-hello-world-demo.git
+git clone https://github.com/surajprakash04/flutter-hello-world-demo.git
 cd flutter-hello-world-demo
 Verify your environment:
 
